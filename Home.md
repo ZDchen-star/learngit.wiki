@@ -19,6 +19,8 @@ https://www.youtube.com/watch?v=nfoudtpBV68&list=PL6397E4B26D00A269
 
 http://cs224d.stanford.edu/syllabus.html
 
+哔哩哔哩链接：https://www.bilibili.com/video/av55089927?from=search&seid=10632198654361636126
+
 
 
 • Coursera：自然语言处理简介[由密西根大学提供的NLP课程]
